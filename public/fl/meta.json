@@ -1,0 +1,35 @@
+{
+ "bounds": [
+  -87.69,
+  24.35,
+  -79.92,
+  31.05
+ ],
+ "minzoom": 8,
+ "maxzoom": 12,
+ "tiles": 2734,
+ "built": "2026-12-11",
+ "v": "2026-12-11-2248",
+ "planes": 6,
+ "veg": "plane 5 channel 2",
+ "species": {
+  "elk": "plane 2 channel 2",
+  "deer": "plane 3 channel 0",
+  "pronghorn": "plane 3 channel 1",
+  "whitetail": "plane 3 channel 2",
+  "bear": "plane 4 channel 0",
+  "moose": "plane 4 channel 1",
+  "bighorn": "plane 4 channel 2",
+  "goat": "plane 5 channel 0",
+  "turkey": "plane 5 channel 1"
+ },
+ "sources": {
+  "canopy": "USFS NLCD TCC CONUS v2025-6 (IIPP), https://imagery.geoplatform.gov/iipp/rest/services/Vegetation/USFS_EDW_NLCD_TCC_CONUS/ImageServer/exportImage, lockRaster 79",
+  "osm": "Geofabrik fl-latest.osm.pbf",
+  "mvum": "USFS EDW_MVUM_01 layers 1 (roads) and 2 (trails)",
+  "usfs": "USFS EDW_BasicOwnership_01 layer 0",
+  "ranges": "none: deer tags are good statewide, so the model shades the whole state (Census state outline)",
+  "terrain": "AWS Terrain Tiles z12 (USGS 3DEP)",
+  "veg": "LANDFIRE LF2024 Existing Vegetation Type (EVT) CONUS, 30 m"
+ }
+}
