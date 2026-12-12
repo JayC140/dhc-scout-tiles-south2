@@ -1,0 +1,9 @@
+/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Expose-Headers: Content-Encoding, Content-Length, Content-Type
+  Timing-Allow-Origin: *
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+
+/:st/v/*
+  Content-Type: application/x-protobuf

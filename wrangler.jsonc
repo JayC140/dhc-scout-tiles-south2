@@ -1,0 +1,9 @@
+{
+  // Static-only Worker: serves Divide Scout's map tiles for the south region (part 2: activity-model factor tiles). No script, so every request is a static
+  // asset (free and unlimited on Cloudflare). Built by draw-planner/pipeline (see docs/OPERATIONS.md there).
+  "name": "dhc-scout-tiles-south2",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "not_found_handling": "none" },
+  // branch builds get a private preview address (<branch>-dhc-scout-tiles-south2.jevan-chamberlain.workers.dev)
+  "previews": {}
+}
